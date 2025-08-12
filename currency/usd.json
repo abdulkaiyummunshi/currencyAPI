@@ -1,7 +1,7 @@
 {
   "date": "2025-08-12",
   "base_currency": "USD",
-  "rates": {
+  "usd": {
     "AED": 3.67,
     "AFN": 72.84,
     "ALL": 93.92,
